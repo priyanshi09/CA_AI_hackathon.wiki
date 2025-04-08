@@ -12,3 +12,5 @@
 1. `odl_user_1668092@cloudevents.ai	rbbs75RXX*L8	Rekha Hamilton`
 1. `odl_user_1668094@cloudevents.ai	gvwa80FOP*W0	test SREVM64191`
 1. `odl_user_1668095@cloudevents.ai	eqmk87JVH*nM	Jack Vang`
+
+https://teams.microsoft.com/meet/236690771558?p=74om2X6y
